@@ -153,7 +153,7 @@ jupyter lab
 
 | # | Lesson | What you build | Status |
 |:-:|---|---|:-:|
-| 14 | Evaluation basics | recall@k, MRR, and generation metrics | 📅 |
+| 14 | [Evaluation basics](notebooks/English/14_evaluation_basics.ipynb) | recall@k, MRR, and generation metrics | ✅ |
 | 15 | Evaluation datasets | Build questions and reference answers | 📅 |
 | 16 | RAGAS | Faithfulness, relevancy, context precision and recall | 📅 |
 | 17 | A/B experiments | Measure the effect of chunk size and embeddings | 📅 |
