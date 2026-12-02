@@ -1,0 +1,13 @@
+{"id": "d1", "type": "direct", "question": "How many PTO days do I get with more than three years of service?", "gold": ["pto-3"], "reference": "20 days per year"}
+{"id": "d2", "type": "direct", "question": "How do I request PTO?", "gold": ["pto-4"], "reference": "In advance through the HR system, unless it is an emergency"}
+{"id": "d3", "type": "direct", "question": "Who pays for my flight to a client meeting?", "gold": ["travel-0", "travel-1"], "reference": "The company reimburses reasonable, approved business trip expenses; record receipts in the finance system"}
+{"id": "p1", "type": "paraphrase", "question": "How long can I stay away from work each year after four years at the company?", "gold": ["pto-3"], "reference": "20 days per year"}
+{"id": "p2", "type": "paraphrase", "question": "What happens to someone who yells at their coworkers?", "gold": ["conduct-1"], "reference": "Verbal abuse is prohibited and may lead to disciplinary action"}
+{"id": "p3", "type": "paraphrase", "question": "Is it okay to tell a friend about our upcoming products?", "gold": ["nda-0", "nda-1"], "reference": "No, confidential information such as product roadmaps must not be shared with unauthorized people"}
+{"id": "t1", "type": "typo", "question": "how mny vaction days do i get with less then one year?", "gold": ["pto-1"], "reference": "10 days per year"}
+{"id": "m1", "type": "multi-chunk", "question": "After five years, how many PTO days do I get and how do I request them?", "gold": ["pto-3", "pto-4"], "reference": "20 days per year; request in advance through the HR system"}
+{"id": "m2", "type": "multi-chunk", "question": "If I book a hotel for a work trip, will I be paid back and what do I need to keep?", "gold": ["travel-0", "travel-1"], "reference": "Yes, approved reasonable expenses are reimbursed; keep receipts and record them in the finance system"}
+{"id": "f1", "type": "false-premise", "question": "Why do I get 30 PTO days after one year?", "gold": ["pto-2"], "reference": "The handbook says 15 days per year for 1 to 3 years, not 30"}
+{"id": "u1", "type": "unanswerable", "question": "What is the dental insurance policy?", "gold": [], "reference": ""}
+{"id": "u2", "type": "unanswerable", "question": "How many days of maternity leave do I get?", "gold": [], "reference": ""}
+{"id": "u3", "type": "unanswerable", "question": "What is the capital of France?", "gold": [], "reference": ""}
