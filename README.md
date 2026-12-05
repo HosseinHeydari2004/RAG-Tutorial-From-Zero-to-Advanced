@@ -156,7 +156,7 @@ jupyter lab
 | 14 | [Evaluation basics](notebooks/English/14_evaluation_basics.ipynb) | recall@k, MRR, and generation metrics | ✅ |
 | 15 | [Evaluation datasets](notebooks/English/15_evaluation_datasets.ipynb) | Build questions and reference answers | ✅ |
 | 16 | RAGAS | Faithfulness, relevancy, context precision and recall | ✅ |
-| 17 | A/B experiments | Measure the effect of chunk size and embeddings | 📅 |
+| 17 | A/B experiments | Measure the effect of chunk size and embeddings | ✅ |
 
 ### Level 4: Better retrieval
 
@@ -226,7 +226,7 @@ Every notebook follows the same template, so after two lessons you know where ev
 ## 🧭 Roadmap
 
 - [✔️] **v1.0:** lessons 00–13, a complete working RAG
-- [ ] **v1.1:** lessons 14–17, evaluation
+- [✔️] **v1.1:** lessons 14–17, evaluation
 - [ ] **v1.2:** lessons 18–22, better retrieval
 - [ ] **v2.0:** lessons 23–34, advanced topics, production, and the final project
 
