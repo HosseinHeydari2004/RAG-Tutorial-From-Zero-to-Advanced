@@ -162,7 +162,7 @@ jupyter lab
 
 | # | Lesson | What you build | Status |
 |:-:|---|---|:-:|
-| 18 | Hybrid search | BM25 + vector search | 📅 |
+| 18 | [Hybrid search](notebooks/English/18_hybrid_search.ipynb) | BM25 + vector search | 🚧 |
 | 19 | Reranking | Cross-encoders on top of retrieved results | 📅 |
 | 20 | Query transformation | Rewriting, multi-query, HyDE | 📅 |
 | 21 | Context compression | Shrink retrieved context | 📅 |
