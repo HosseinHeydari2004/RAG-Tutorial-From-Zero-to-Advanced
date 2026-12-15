@@ -23,13 +23,8 @@
 
 </div>
 
-<p align="center">
-  <img
-    src="assets/rag_tutorial_readme_banner.png"
-    alt="RAG: From Zero to Advanced"
-    width="100%"
-  />
-</p>
+<img src="https://github.com/user-attachments/assets/79454f5b-29a5-44d8-b342-4180fe09a246" />
+
 
 ---
 
