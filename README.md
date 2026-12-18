@@ -164,7 +164,7 @@ jupyter lab
 |:-:|---|---|:-:|
 | 18 | [Hybrid search](notebooks/English/18_hybrid_search.ipynb) | BM25 + vector search | ✅ |
 | 19 | [Reranking](notebooks/English/19_reranking.ipynb) | Cross-encoders on top of retrieved results | ✅ |
-| 20 | Query transformation | Rewriting, multi-query, HyDE | 📅 |
+| 20 | [Query transformation](notebooks/English/20_query_transformation.ipynb) | Rewriting, multi-query, HyDE | 🚧 |
 | 21 | Context compression | Shrink retrieved context | 📅 |
 | 22 | Parent-child retrieval | Small chunks to search, large chunks to answer | 📅 |
 
